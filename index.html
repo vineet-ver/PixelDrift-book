@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelDrift Book | The Ultimate Machine</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="loader-overlay" id="loader">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <div class="loading-text" id="loadingText">Synthesizing Experience... 0%</div>
+        </div>
+    </div>
+
+    <!-- Fixed full-screen canvas background -->
+    <div class="canvas-wrapper">
+        <canvas id="sequence-canvas"></canvas>
+        <div class="canvas-vignette"></div>
+    </div>
+
+    <!-- Scrollable content overlaid on top -->
+    <div class="content-overlay">
+
+        <!-- Section 1: Hero (Laptop Closed) -->
+        <section class="screen hero">
+            <div class="hero-content reveal">
+                <h2 class="pre-title">Introducing</h2>
+                <h1 class="main-title">PixelDrift Book</h1>
+                <p class="subtitle">Power begins when it opens. The dawn of a new era in spatial computing.</p>
+                <div class="scroll-indicator">
+                    <span>Scroll to experience</span>
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Display (Laptop begins to open) -->
+        <section class="screen align-right">
+            <div class="glass-panel reveal">
+                <h2 class="panel-title">Infinite Retina XDR</h2>
+                <p class="panel-desc">A display that defies logic. 10,000 nits peak brightness with zero bezels. True
+                    blacks achieved through quantum-dot OLED synthesis.</p>
+                <ul class="feature-list">
+                    <li><span>Refresh Rate</span> 240Hz ProMotion</li>
+                    <li><span>Resolution</span> 8K Spatial</li>
+                    <li><span>Color</span> 100% Rec.2020</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Section 3: Performance (Laptop half open) -->
+        <section class="screen align-left">
+            <div class="glass-panel reveal">
+                <div class="glow-edge"></div>
+                <h2 class="panel-title">M-Ultra Architecture</h2>
+                <p class="panel-desc">Powered by a 3nm silicon marvel. The neural engine predicts your workflow before
+                    you even initiate it.</p>
+                <div class="chip-stats">
+                    <div class="stat">
+                        <h3>128</h3>
+                        <span>CPU Cores</span>
+                    </div>
+                    <div class="stat">
+                        <h3>256</h3>
+                        <span>GPU Cores</span>
+                    </div>
+                    <div class="stat">
+                        <h3>2TB/s</h3>
+                        <span>Bandwidth</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Engineering (Laptop mostly open) -->
+        <section class="screen align-right">
+            <div class="glass-panel reveal">
+                <h2 class="panel-title">Aerospace Grade</h2>
+                <p class="panel-desc">Forged from a single block of liquid-metal titanium alloy. Absolute zero thermal
+                    throttling with cryogenic cooling pathways.</p>
+                <div class="engineering-grid">
+                    <div class="e-item">0.4in <span>Thickness</span></div>
+                    <div class="e-item">1.2lbs <span>Weight</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Conclusion / CTA (Laptop fully open) -->
+        <section class="screen final-cta">
+            <div class="cta-content reveal">
+                <h1 class="main-title">Step into the Future</h1>
+                <p class="subtitle">The ultimate machine is ready for you. Available in Phantom Black and Celestial
+                    Silver.</p>
+                <div class="action-buttons">
+                    <button class="btn-primary">Pre-Order Now <span>$9,999</span></button>
+                    <button class="btn-secondary">View Event AR</button>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
